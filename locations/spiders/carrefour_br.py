@@ -25,7 +25,6 @@ BRANCH_PREFIX = re.compile(
 
 class CarrefourBRSpider(Spider):
     name = "carrefour_br"
-    requires_proxy = True
 
     async def start(self) -> AsyncIterator[JsonRequest]:
         yield JsonRequest(
