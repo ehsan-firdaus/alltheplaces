@@ -11,7 +11,6 @@ class StephanePlazaImmobilierFRSpider(Spider):
     name = "stephane_plaza_immobilier_fr"
     item_attributes = {"brand": "Stéphane Plaza Immobilier", "brand_wikidata": "Q97368097"}
     allowed_domains = ["www.stephaneplazaimmobilier.com"]
-    requires_proxy = True
     # The API answers 403 without a session cookie (set by /agences/), the AJAX header and the Fetch Metadata headers of a browser.
     headers = {
         "X-Requested-With": "XMLHttpRequest",
