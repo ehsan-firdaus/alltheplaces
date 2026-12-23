@@ -15,7 +15,6 @@ class HmvSpider(JSONBlobSpider):
     item_attributes = {"brand": "HMV", "brand_wikidata": "Q10854572"}
     start_urls = ["https://hmv.com/api/stores?limitTo=3000&source=StoreFinder&type=1&postcode=Birmingham"]
     locations_key = ["stores"]
-    requires_proxy = "GB"  # The store API returns 403 in CI with the browser user agent.
     needs_json_request = True
 
     def post_process_item(self, item: Feature, response: TextResponse, feature: dict) -> Iterable[Feature]:
